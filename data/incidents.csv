@@ -1,0 +1,6 @@
+id,title,description,severity,root_cause,resolution
+1,Database timeout,Database not responding to queries,High,Connection pool exhausted,Increase DB pool size
+2,API crash,Backend service failing,High,Memory leak,Restart service
+3,Login failure,Users cannot login to system,Medium,Authentication service down,Restart auth service
+4,Slow response,Application running very slow,Medium,High database latency,Optimize queries
+5,Server error,Server returning 500 error,High,Deployment bug,Rollback deployment
